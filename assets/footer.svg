@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 90" width="900" height="90" role="img" aria-label="Footer Banner">
+  <defs>
+    <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="900" height="90" rx="12" ry="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footerClip)">
+    <path d="M0,34 C190,6 370,66 570,28 C710,2 815,38 900,22 L900,90 L0,90 Z" fill="url(#footerGrad)" fill-opacity="0.28"/>
+    <path d="M0,48 C220,16 400,76 620,38 C750,16 835,48 900,34 L900,90 L0,90 Z" fill="url(#footerGrad)"/>
+    <text x="450" y="72" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="rgba(255,255,255,0.92)">Thanks for visiting · Built with AI-Native Engineering</text>
+  </g>
+</svg>

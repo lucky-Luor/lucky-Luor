@@ -1,13 +1,15 @@
 <!-- Header Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,50:0284c7,100:10b981&height=190&section=header&text=Hi%2C%20I'm%20Luor&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI%20Application%20%26%20Agent%20Engineer%20%C2%B7%20Java%20Backend&descSize=18&descAlignY=62&animation=fadeIn" alt="Header Banner" />
+  <p>
+    <img width="100%" src="./assets/header.svg" alt="Hi, I'm Luor - AI Application & Agent Engineer" />
+  </p>
 
   <!-- Typing SVG -->
-  <a href="https://github.com/lucky-Luor">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=720&lines=Building+Reusable+AI+Agent+Skills+%26+Harness+Systems;Java+Backend+%C2%B7+Spring+Boot+%C2%B7+LangChain4j+%C2%B7+RAG+%C2%B7+MCP;Creator+of+bilibili-douyin-notes+(227%2B+Stars+%C2%B7+219%2B+Forks);Based+in+Shenzhen%2C+China+%C2%B7+Open+to+Tech+Exchange" alt="Typing SVG" />
-  </a>
-
-  <br/>
+  <p>
+    <a href="https://github.com/lucky-Luor">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=720&lines=Building+Reusable+AI+Agent+Skills+%26+Harness+Systems;Java+Backend+%C2%B7+Spring+Boot+%C2%B7+LangChain4j+%C2%B7+RAG+%C2%B7+MCP;Creator+of+bilibili-douyin-notes+(227%2B+Stars+%C2%B7+219%2B+Forks);Based+in+Shenzhen%2C+China+%C2%B7+Open+to+Tech+Exchange" alt="Typing SVG" />
+    </a>
+  </p>
 
   <!-- Quick Metrics & Contact Badges -->
   <p>
@@ -166,4 +168,6 @@
 </div>
 
 <!-- Footer Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:0284c7,100:1d4ed8&height=100&section=footer" alt="Footer Banner" />
+<p align="center">
+  <img width="100%" src="./assets/footer.svg" alt="Footer Banner" />
+</p>
