@@ -141,9 +141,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=lucky-Luor&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=lucky-Luor&show_icons=true&include_all_commits=true&count_private=true&theme=default&hide_border=true" />
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=lucky-Luor&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="lucky-Luor's GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=lucky-Luor&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=lucky-Luor&show_icons=true&theme=default&hide_border=true" />
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=lucky-Luor&show_icons=true&theme=tokyonight&hide_border=true" alt="lucky-Luor's GitHub Stats" />
   </picture>
   &nbsp;
   <picture>
